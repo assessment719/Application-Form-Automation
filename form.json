@@ -1,0 +1,63 @@
+{
+    "steps": [
+      {
+        "stepName": "Step 1 - Personal Information",
+        "actions": [
+          {"action": "input", "fieldLabel": "First Name", "value": "Rahul"},
+          {"action": "input", "fieldLabel": "Middle Name", "value": "Kumar"},
+          {"action": "input", "fieldLabel": "Last Name", "value": "Das"},
+          {"action": "input", "fieldLabel": "Date of Birth", "value": "1999-08-15"},
+          {"action": "radio", "fieldLabel": "Gender", "value": "Male"},
+          {"action": "dropdown", "fieldLabel": "Nationality", "value": "India"},
+          {"action": "input", "fieldLabel": "Student ID Number", "value": "STU-2024-0001"}
+        ]
+      },
+      {
+        "stepName": "Step 2 - Contact Information",
+        "actions": [
+          {"action": "input", "fieldLabel": "Email Address", "value": "rahul.das@email.com"},
+          {"action": "input", "fieldLabel": "Phone Number", "value": "+91 9876543210"},
+          {"action": "input", "fieldLabel": "Alternate Phone", "value": "+91 9123456780"},
+          {"action": "textarea", "fieldLabel": "Street Address", "value": "12 Park Street, Kolkata"},
+          {"action": "input", "fieldLabel": "City", "value": "Kolkata"},
+          {"action": "input", "fieldLabel": "State/Province", "value": "West Bengal"},
+          {"action": "input", "fieldLabel": "ZIP/Postal Code", "value": "700016"},
+          {"action": "dropdown", "fieldLabel": "Country", "value": "India"}
+        ]
+      },
+      {
+        "stepName": "Step 3 - Educational Background",
+        "actions": [
+          {"action": "input", "fieldLabel": "Previous School/College", "value": "South City College"},
+          {"action": "input", "fieldLabel": "Year of Graduation", "value": "2023"},
+          {"action": "input", "fieldLabel": "GPA/Percentage", "value": "8.2 CGPA"},
+          {"action": "dropdown", "fieldLabel": "Program of Interest", "value": "Computer Science"},
+          {"action": "input", "fieldLabel": "Expected Start Date", "value": "2026-09-01"},
+          {"action": "radio", "fieldLabel": "Study Mode", "value": "Full-Time"},
+          {"action": "checkbox", "fieldLabel": "Sports"},
+          {"action": "checkbox", "fieldLabel": "Music"}
+        ]
+      },
+      {
+        "stepName": "Step 4 - Document Upload",
+        "actions": [
+          {"action": "fileUpload", "fieldLabel": "Passport/ID Document", "filePath": "passport.pdf"},
+          {"action": "fileUpload", "fieldLabel": "Academic Transcript", "filePath": "transcript.pdf"},
+          {"action": "fileUpload", "fieldLabel": "Letter of Recommendation", "filePath": "lor.pdf"},
+          {"action": "fileUpload", "fieldLabel": "Recent Photograph", "filePath": "photo.jpg"}
+        ]
+      },
+      {
+        "stepName": "Step 5 - Verification & Confirmation",
+        "actions": [
+          {"action": "input", "fieldLabel": "Emergency Contact Name", "value": "Amit Das"},
+          {"action": "input", "fieldLabel": "Emergency Contact Phone", "value": "+91 9000000000"},
+          {"action": "dropdown", "fieldLabel": "Relationship", "value": "Parent"},
+          {"action": "dropdown", "fieldLabel": "How did you hear about us?", "value": "Website"},
+          {"action": "mathSolve", "fieldLabel": "Math Verification"},
+          {"action": "checkbox", "fieldLabel": "I agree to the terms and conditions"},
+          {"action": "checkbox", "fieldLabel": "I would like to receive updates and newsletters from the university"}
+        ]
+      }
+    ]
+  }
